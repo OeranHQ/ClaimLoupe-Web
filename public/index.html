@@ -46,8 +46,8 @@
         </div>
         <p>Share of paid bookings from repeat customers in June</p>
         <dl class="preview-comparison">
-          <div><dt>Reported share</dt><dd>60<span>%</span></dd></div>
-          <div><dt>Reconciled share</dt><dd>50<span>%</span></dd></div>
+          <div><dt>Reported share</dt><dd>60<span>%</span><span class="share-track share-reported" aria-hidden="true"></span></dd></div>
+          <div><dt>Reconciled share</dt><dd>50<span>%</span><span class="share-track share-reconciled" aria-hidden="true"></span></dd></div>
         </dl>
         <dl class="preview-detail">
           <div><dt>Repeat bookings</dt><dd>3</dd></div>
@@ -113,6 +113,19 @@
           </div>
           <details>
             <summary>Show the worked answer</summary>
+            <figure class="denominator-figure" aria-labelledby="denominator-caption">
+              <figcaption id="denominator-caption">Same three repeat bookings, different totals</figcaption>
+              <div class="count-row count-reported">
+                <span>Reported</span>
+                <span class="booking-strip" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+                <strong>3 of 5</strong>
+              </div>
+              <div class="count-row count-reconciled">
+                <span>Reconciled</span>
+                <span class="booking-strip" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+                <strong>3 of 6</strong>
+              </div>
+            </figure>
             <p>Using five as the denominator gives the reported 60%. The table shows six paid bookings, so the repeat share is 3 out of 6, or 50%.</p>
           </details>
         </div>
@@ -129,10 +142,17 @@
           <a class="text-link" href="https://github.com/OeranHQ/ClaimLoupe">Explore the study software</a>
         </div>
       </div>
-      <aside class="study-note" aria-labelledby="status-title">
-        <h3 id="status-title">What the example shows</h3>
-        <p>The example illustrates how a real citation can support a numerator while leaving the denominator wrong. Human study results are pending.</p>
-      </aside>
+      <figure class="study-note study-diagram" aria-labelledby="assignment-caption">
+        <figcaption id="assignment-caption">Evidence assignment</figcaption>
+        <div class="diagram-node diagram-root">Same claim and raw records</div>
+        <ul class="diagram-branches" aria-label="Three evidence conditions">
+          <li>Raw records only</li>
+          <li>With author-selected rows</li>
+          <li>With independent totals</li>
+        </ul>
+        <div class="diagram-node diagram-outcome">Compare review decisions</div>
+        <p>Human study results are pending.</p>
+      </figure>
     </section>
 
     <footer class="folio-footer">
