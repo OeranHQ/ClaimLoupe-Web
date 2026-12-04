@@ -62,14 +62,18 @@
           <h2 id="evidence-title">Compare the evidence</h2>
           <p>Each condition shows the same claim and source records.</p>
         </div>
-        <label class="condition-picker" hidden>
-          Evidence condition
-          <select id="condition" aria-controls="evidence-explanation">
-            <option value="raw">Raw records</option>
-            <option value="author">Author-selected rows</option>
-            <option value="independent">Independent totals</option>
-          </select>
-        </label>
+        <div class="condition-picker" hidden>
+          <span id="condition-label">Evidence condition</span>
+          <button type="button" class="condition-trigger" id="condition" role="combobox" aria-labelledby="condition-label" aria-controls="condition-options" aria-expanded="false" aria-haspopup="listbox" data-mode="raw">
+            <span class="condition-glyph" aria-hidden="true"></span>
+            <span class="condition-value">Raw records</span>
+          </button>
+          <ul id="condition-options" class="condition-options" role="listbox" aria-labelledby="condition-label" hidden>
+            <li id="option-raw" role="option" aria-selected="true" data-mode="raw"><span class="condition-glyph" aria-hidden="true"></span><span>Raw records</span></li>
+            <li id="option-author" role="option" aria-selected="false" data-mode="author"><span class="condition-glyph" aria-hidden="true"></span><span>Author-selected rows</span></li>
+            <li id="option-independent" role="option" aria-selected="false" data-mode="independent"><span class="condition-glyph" aria-hidden="true"></span><span>Independent totals</span></li>
+          </ul>
+        </div>
       </div>
       <div class="evidence-grid">
         <div class="source-panel">
