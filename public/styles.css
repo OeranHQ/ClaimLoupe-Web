@@ -225,7 +225,8 @@ button, select, summary { cursor: pointer; }
 
 .condition-options li { min-height: 2.75rem; padding-inline: .55rem; cursor: pointer; }
 .condition-options li[aria-selected="true"] { background: #e9efb9; }
-.condition-options li.is-active, .condition-options li:hover { box-shadow: inset 2px 0 var(--ink); background: #eef1dd; }
+.condition-options li.is-active, .condition-options li:hover { background: #eef1dd; }
+.condition-trigger:focus-visible + .condition-options li.is-active { box-shadow: inset 2px 0 var(--ink); }
 .condition-options li[aria-selected="true"]::after {
   width: .5rem;
   height: .26rem;
